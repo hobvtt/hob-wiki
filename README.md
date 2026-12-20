@@ -1,7 +1,4 @@
-# Hob Wiki
+# hob-wiki
 
-A general-purpose compiled LLM-Wiki engine for humans, applications and agents. Portable Markdown and YAML are the canonical source, not a proprietary database.
-
-**Status:** pre-release architecture and initial development. No supported release yet.
-
-See [architecture](docs/architecture.md) and [contributor guidance](AGENTS.md).
+This work lives in [hobvtt/hob](https://github.com/hobvtt/hob) as the `@hobvtt/wiki` package.
+See hob's [architecture](https://github.com/hobvtt/hob/blob/main/docs/architecture.md).
